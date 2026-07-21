@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vignesh M | Cybersecurity & Cloud Security Analyst</title>
+<meta name="description" content="Vignesh M — Cybersecurity & Cloud Security Analyst specializing in AWS cloud infrastructure, network security, digital forensics and threat intelligence.">
+<meta name="keywords" content="Vignesh M, Cybersecurity Analyst, Cloud Security Analyst, AWS, Network Security, Digital Forensics, Chennai">
+<meta name="author" content="Vignesh M">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Vignesh M | Cybersecurity & Cloud Security Analyst">
+<meta property="og:description" content="Cybersecurity & Cloud Security professional specializing in AWS, network defense, and digital forensics.">
+<meta property="og:type" content="website">
+
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ BOOT / LOADING SEQUENCE ============ -->
+<div id="boot-screen" aria-hidden="true">
+  <div class="boot-terminal">
+    <p class="boot-line" data-text="&gt; initializing secure_session.sh"></p>
+    <p class="boot-line" data-text="&gt; verifying credentials ................ OK"></p>
+    <p class="boot-line" data-text="&gt; decrypting portfolio_payload.bin ..... OK"></p>
+    <p class="boot-line" data-text="&gt; loading identity: VIGNESH_M"></p>
+    <p class="boot-line boot-final" data-text="&gt; ACCESS GRANTED"></p>
+    <div class="boot-bar"><span></span></div>
+  </div>
+</div>
+
+<!-- ============ AMBIENT BACKGROUND CANVAS ============ -->
+<canvas id="net-canvas" aria-hidden="true"></canvas>
+<div class="mouse-glow" id="mouse-glow" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ SIDE NAV (dot rail) ============ -->
+<nav class="rail" aria-label="Section navigation">
+  <ul>
+    <li><a href="#hero" class="rail-dot active" data-label="Home"><span></span></a></li>
+    <li><a href="#about" class="rail-dot" data-label="About"><span></span></a></li>
+    <li><a href="#skills" class="rail-dot" data-label="Skills"><span></span></a></li>
+    <li><a href="#experience" class="rail-dot" data-label="Experience"><span></span></a></li>
+    <li><a href="#projects" class="rail-dot" data-label="Projects"><span></span></a></li>
+    <li><a href="#education" class="rail-dot" data-label="Education"><span></span></a></li>
+    <li><a href="#contact" class="rail-dot" data-label="Contact"><span></span></a></li>
+  </ul>
+</nav>
+
+<!-- ============ TOP NAV ============ -->
+<header class="topbar">
+  <a href="#hero" class="brand"><span class="brand-bracket">[</span>VM<span class="brand-bracket">]</span></a>
+  <nav class="topnav" aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="assets/resume.pdf" download class="btn btn-ghost btn-sm"><i class="fa-solid fa-download"></i> Resume</a>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+  <a href="assets/resume.pdf" download class="btn btn-primary btn-sm">Download Resume</a>
+</div>
+
+<main>
+<!-- ============ HERO ============ -->
+<section id="hero" class="hero">
+  <div class="hero-inner container">
+    <p class="eyebrow mono reveal">$ whoami</p>
+
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <h1 class="hero-name reveal">VIGNESH <span class="text-gradient">M</span></h1>
+        <h2 class="hero-role mono reveal">
+          <span id="typed-role"></span><span class="cursor">_</span>
+        </h2>
+        <p class="hero-intro reveal">
+          Cybersecurity and Cloud Security professional specializing in AWS infrastructure,
+          network defense, and digital forensics — pursuing an M.Sc. in Cyber Forensics &amp;
+          Information Security while building a hands-on foundation in threat detection and
+          secure cloud architecture.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="assets/resume.pdf" download class="btn btn-primary">
+            <i class="fa-solid fa-download"></i> Download Resume
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fa-solid fa-envelope"></i> Contact Me
+          </a>
+          <a href="#projects" class="btn btn-outline">
+            <i class="fa-solid fa-diagram-project"></i> View Projects
+          </a>
+        </div>
+
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <span class="stat-num" data-count="2">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Internships Completed</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="3">0</span>
+            <span class="stat-label">Security &amp; Cloud Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="1">0</span>
+            <span class="stat-label">AWS Certification</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hud-frame">
+          <span class="hud-corner tl"></span><span class="hud-corner tr"></span>
+          <span class="hud-corner bl"></span><span class="hud-corner br"></span>
+          <div class="avatar-ring">
+            <div class="avatar-photo">
+              <img src="assets/images/profile.jpg" alt="Vignesh M — Cybersecurity & Cloud Security Analyst" onerror="this.parentElement.classList.add('img-fallback')">
+              <span class="avatar-fallback mono">VM</span>
+            </div>
+          </div>
+          <div class="hud-tag mono">STATUS: <span class="tag-ok">SECURE</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About section"><span></span></a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section">
+  <div class="container">
+    <p class="eyebrow mono reveal">$ cat about_me.md</p>
+    <h2 class="section-title reveal">About Me</h2>
+
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>
+          I'm a results-driven Cybersecurity and Cloud Security professional with hands-on
+          exposure to AWS infrastructure, network security, digital forensics, and information
+          security governance. I'm currently pursuing my M.Sc. in Cyber Forensics &amp;
+          Information Security at Dr. M.G.R. Educational &amp; Research Institute, building on a
+          strong academic foundation and an AWS Certified Cloud Practitioner credential.
+        </p>
+        <p>
+          Alongside my technical training, I bring over two years of professional experience in
+          customer-facing retail roles — sharpening the communication, problem-solving, and
+          stakeholder management skills that carry directly into incident response and
+          cross-team security collaboration.
+        </p>
+        <p>
+          My goal is to contribute to a forward-thinking organization as a Cybersecurity or
+          Cloud Security Analyst — securing cloud environments, investigating cyber threats, and
+          applying modern security frameworks to protect enterprise data assets.
+        </p>
+      </div>
+
+      <div class="about-side reveal">
+        <div class="glass-card strengths-card">
+          <h3 class="mono card-label">// core strengths</h3>
+          <ul class="strength-list">
+            <li><i class="fa-solid fa-magnifying-glass-chart"></i> Analytical &amp; Investigative Thinking</li>
+            <li><i class="fa-solid fa-comments"></i> Communication &amp; Stakeholder Management</li>
+            <li><i class="fa-solid fa-people-group"></i> Team Collaboration</li>
+            <li><i class="fa-solid fa-clock"></i> Time Management</li>
+            <li><i class="fa-solid fa-handshake"></i> Conflict Resolution</li>
+            <li><i class="fa-solid fa-puzzle-piece"></i> Problem Solving</li>
+          </ul>
+        </div>
+        <div class="glass-card focus-card">
+          <h3 class="mono card-label">// currently focused on</h3>
+          <p>Cloud security architecture, threat intelligence, and digital forensics —
+          with a growing focus on AI-assisted threat detection.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section section-alt">
+  <div class="container">
+    <p class="eyebrow mono reveal">$ cat skills.json</p>
+    <h2 class="section-title reveal">Skills &amp; Tools</h2>
+    <p class="section-sub reveal">A technical toolkit spanning cloud security, network defense, forensics and automation.</p>
+
+    <div class="skills-grid">
+
+      <div class="skill-category glass-card reveal">
+        <div class="skill-cat-head"><i class="fa-solid fa-cloud"></i><h3>Cloud</h3></div>
+        <div class="skill-bar-row"><span>AWS <em class="mono">(EC2 · S3 · IAM · CloudWatch · Auto Scaling · CloudFront · VPC)</em></span>
+          <div class="bar"><div class="bar-fill" data-level="85"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-category glass-card reveal">
+        <div class="skill-cat-head"><i class="fa-solid fa-shield-halved"></i><h3>Security</h3></div>
+        <div class="skill-bar-row"><span>Network Security</span><div class="bar"><div class="bar-fill" data-level="85"></div></div></div>
+        <div class="skill-bar-row"><span>Cloud Security</span><div class="bar"><div class="bar-fill" data-level="80"></div></div></div>
+        <div class="skill-bar-row"><span>Threat Intelligence</span><div class="bar"><div class="bar-fill" data-level="75"></div></div></div>
+        <div class="skill-bar-row"><span>Incident Response</span><div class="bar"><div class="bar-fill" data-level="75"></div></div></div>
+        <div class="skill-bar-row"><span>Digital Forensics</span><div class="bar"><div class="bar-fill" data-level="80"></div></div></div>
+        <div class="skill-bar-row"><span>OWASP Top 10</span><div class="bar"><div class="bar-fill" data-level="75"></div></div></div>
+        <div class="skill-bar-row"><span>NIST Cybersecurity Framework</span><div class="bar"><div class="bar-fill" data-level="75"></div></div></div>
+      </div>
+
+      <div class="skill-category glass-card reveal">
+        <div class="skill-cat-head"><i class="fa-solid fa-code"></i><h3>Programming</h3></div>
+        <div class="skill-bar-row"><span>Python <em class="mono">(fundamentals)</em></span><div class="bar"><div class="bar-fill" data-level="60"></div></div></div>
+        <div class="skill-bar-row"><span>HTML</span><div class="bar"><div class="bar-fill" data-level="75"></div></div></div>
+        <div class="skill-bar-row"><span>Linux</span><div class="bar"><div class="bar-fill" data-level="80"></div></div></div>
+        <div class="skill-bar-row"><span>Bash</span><div class="bar"><div class="bar-fill" data-level="75"></div></div></div>
+      </div>
+
+      <div class="skill-category glass-card reveal">
+        <div class="skill-cat-head"><i class="fa-solid fa-toolbox"></i><h3>Tools</h3></div>
+        <div class="tool-chip-grid">
+          <span class="tool-chip"><i class="fa-solid fa-network-wired"></i> Wireshark</span>
+          <span class="tool-chip"><i class="fa-solid fa-magnifying-glass"></i> Nmap</span>
+          <span class="tool-chip"><i class="fa-solid fa-chart-line"></i> Splunk</span>
+          <span class="tool-chip"><i class="fa-solid fa-bug"></i> Metasploit</span>
+          <span class="tool-chip"><i class="fa-brands fa-docker"></i> Docker</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="section">
+  <div class="container">
+    <p class="eyebrow mono reveal">$ tail -f experience.log</p>
+    <h2 class="section-title reveal">Experience</h2>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-card">
+          <div class="timeline-head">
+            <div class="timeline-logo mono">PT</div>
+            <div>
+              <h3>Network Engineer Intern</h3>
+              <p class="timeline-company">Prodapt <span class="dot-sep">•</span> <span class="mono">Duration: 1 Month</span></p>
+            </div>
+          </div>
+          <ul class="timeline-list">
+            <li>Assisted in network monitoring, troubleshooting, and performance analysis.</li>
+            <li>Supported configuration and maintenance of network devices and infrastructure.</li>
+            <li>Analyzed network logs and connectivity issues to help ensure service reliability.</li>
+            <li>Worked with core networking protocols, routing, and switching concepts.</li>
+            <li>Collaborated with senior engineers to optimize network performance and security.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-card">
+          <div class="timeline-head">
+            <div class="timeline-logo mono">TBH</div>
+            <div>
+              <h3>Cybersecurity Intern</h3>
+              <p class="timeline-company">TBH <span class="dot-sep">•</span> <span class="mono">Duration: 1 Month</span></p>
+            </div>
+          </div>
+          <ul class="timeline-list">
+            <li>Assisted in identifying and analyzing security vulnerabilities in systems and networks.</li>
+            <li>Performed basic vulnerability assessments and security testing activities.</li>
+            <li>Monitored security events and reviewed logs for potential threats.</li>
+            <li>Supported implementation of cybersecurity best practices and security controls.</li>
+            <li>Prepared documentation and reports on security findings and recommendations.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="section section-alt">
+  <div class="container">
+    <p class="eyebrow mono reveal">$ ls ./projects</p>
+    <h2 class="section-title reveal">Projects</h2>
+
+    <div class="projects-grid">
+
+      <article class="glass-card project-card reveal">
+        <div class="project-top">
+          <span class="project-tag mono">RESEARCH · DECEPTION TECH</span>
+          <i class="fa-solid fa-shield-virus project-icon"></i>
+        </div>
+        <h3>Web-Based Honeypot Security System</h3>
+        <p class="project-desc">
+          Designed and implemented a web-based honeypot and cyber deception platform to lure,
+          detect, and log malicious activity in real time. The project covers system architecture,
+          detection algorithms, and a fully containerized deployment workflow.
+        </p>
+        <div class="project-features">
+          <h4 class="mono card-label">// key features</h4>
+          <ul>
+            <li>Deception-based architecture to attract and analyze attacker behavior</li>
+            <li>AI-assisted threat intelligence for detection logic</li>
+            <li>Containerized deployment for portability and isolation</li>
+          </ul>
+        </div>
+        <div class="project-tech">
+          <span class="tech-chip">Python</span>
+          <span class="tech-chip">Docker</span>
+          <span class="tech-chip">Threat Intelligence</span>
+          <span class="tech-chip">Cyber Deception</span>
+        </div>
+      </article>
+
+      <article class="glass-card project-card reveal">
+        <div class="project-top">
+          <span class="project-tag mono">AWS · DEVOPS</span>
+          <i class="fa-brands fa-aws project-icon"></i>
+        </div>
+        <h3>AWS Automated Application Deployment Pipeline</h3>
+        <p class="project-desc">
+          Architected and implemented a fully automated application deployment pipeline on AWS,
+          eliminating manual release steps and hardening the environment with least-privilege
+          access controls.
+        </p>
+        <div class="project-features">
+          <h4 class="mono card-label">// key features</h4>
+          <ul>
+            <li>Auto Scaling Groups &amp; Elastic Load Balancers for high availability</li>
+            <li>IAM role-based access control (RBAC) enforcing least privilege</li>
+            <li>S3 versioning &amp; lifecycle policies for automated, cost-optimized backups</li>
+          </ul>
+        </div>
+        <div class="project-results">
+          <div class="result-pill"><strong>60%</strong><span>faster release time</span></div>
+          <div class="result-pill"><strong>99.9%</strong><span>application availability</span></div>
+        </div>
+        <div class="project-tech">
+          <span class="tech-chip">EC2</span>
+          <span class="tech-chip">S3</span>
+          <span class="tech-chip">IAM</span>
+          <span class="tech-chip">Auto Scaling</span>
+          <span class="tech-chip">CloudFront</span>
+          <span class="tech-chip">CodeDeploy</span>
+          <span class="tech-chip">CloudWatch</span>
+        </div>
+      </article>
+
+      <article class="glass-card project-card reveal">
+        <div class="project-top">
+          <span class="project-tag mono">RESEARCH · CRITICAL INFRASTRUCTURE</span>
+          <i class="fa-solid fa-charging-station project-icon"></i>
+        </div>
+        <h3>EV Charging Infrastructure Security Analysis</h3>
+        <p class="project-desc">
+          Conducted an in-depth research and analysis project on the cybersecurity landscape of
+          Electric Vehicle charging infrastructure — covering smart chargers, communication
+          protocols, and potential attack vectors.
+        </p>
+        <div class="project-features">
+          <h4 class="mono card-label">// key features</h4>
+          <ul>
+            <li>Evaluated ISO 15118 and OCPP communication security</li>
+            <li>Identified protocol-level vulnerabilities and recommended mitigations</li>
+            <li>Assessed AC/DC charger categories against IEC cybersecurity standards</li>
+          </ul>
+        </div>
+        <div class="project-results">
+          <div class="result-pill"><strong>Faculty</strong><span>panel presentation</span></div>
+        </div>
+        <div class="project-tech">
+          <span class="tech-chip">ISO 15118</span>
+          <span class="tech-chip">OCPP</span>
+          <span class="tech-chip">Smart Charging</span>
+          <span class="tech-chip">Network Security</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION & CERTIFICATION ============ -->
+<section id="education" class="section">
+  <div class="container">
+    <p class="eyebrow mono reveal">$ cat education.yaml</p>
+    <h2 class="section-title reveal">Education &amp; Certification</h2>
+
+    <div class="edu-grid">
+      <div class="glass-card edu-card reveal">
+        <i class="fa-solid fa-graduation-cap edu-icon"></i>
+        <span class="edu-period mono">2023 — Present</span>
+        <h3>M.Sc. Cyber Forensics &amp; Information Security</h3>
+        <p class="edu-school">Dr. M.G.R. Educational &amp; Research Institute (University), Chennai</p>
+        <p class="edu-coursework">Digital Forensics · Network Security · Cryptography · Ethical Hacking · Cloud Security · Cyber Law &amp; Compliance · Malware Analysis · Database Security</p>
+      </div>
+
+      <div class="glass-card edu-card reveal">
+        <i class="fa-solid fa-graduation-cap edu-icon"></i>
+        <span class="edu-period mono">2020 — 2023</span>
+        <h3>Bachelor of Computer Application (BCA)</h3>
+        <p class="edu-school">S.I.V.E.T. College, University of Madras, Chennai</p>
+        <p class="edu-coursework">Computer Networks · Operating Systems (Linux) · DBMS · Web Technologies · Software Engineering · Data Structures</p>
+      </div>
+
+      <div class="glass-card edu-card cert-card reveal">
+        <i class="fa-solid fa-certificate edu-icon"></i>
+        <span class="edu-period mono">2023</span>
+        <h3>AWS Certified Cloud Practitioner <span class="mono cert-code">(CLF-C02)</span></h3>
+        <p class="edu-school">Amazon Web Services</p>
+        <span class="badge-verified"><i class="fa-solid fa-circle-check"></i> Verified Credential</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section section-alt">
+  <div class="container">
+    <p class="eyebrow mono reveal">$ ping vignesh.m --secure</p>
+    <h2 class="section-title reveal">Get In Touch</h2>
+    <p class="section-sub reveal">Open to cybersecurity and cloud security analyst roles — let's connect.</p>
+
+    <div class="contact-grid">
+      <div class="glass-card contact-info reveal">
+        <a href="tel:+919843417248" class="contact-line">
+          <i class="fa-solid fa-phone"></i>
+          <span>+91 98434 17248</span>
+        </a>
+        <a href="mailto:vineshofficial2002@gmail.com" class="contact-line">
+          <i class="fa-solid fa-envelope"></i>
+          <span>vineshofficial2002@gmail.com</span>
+        </a>
+        <a href="https://linkedin.com/in/vigneshm-cyber" target="_blank" rel="noopener" class="contact-line">
+          <i class="fa-brands fa-linkedin"></i>
+          <span>linkedin.com/in/vigneshm-cyber</span>
+        </a>
+        <a href="#" target="_blank" rel="noopener" class="contact-line">
+          <i class="fa-brands fa-github"></i>
+          <span>github.com/vigneshm <em class="mono placeholder-note">(add your link)</em></span>
+        </a>
+        <div class="contact-location">
+          <i class="fa-solid fa-location-dot"></i><span>Chennai, Tamil Nadu, India</span>
+        </div>
+
+        <div class="map-placeholder" aria-hidden="true">
+          <iframe
+            title="Chennai, Tamil Nadu map"
+            src="https://maps.google.com/maps?q=Chennai%2C%20Tamil%20Nadu&t=&z=11&ie=UTF8&iwloc=&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <form class="glass-card contact-form reveal" id="contact-form">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-row">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">
+          <i class="fa-solid fa-paper-plane"></i> Send Message
+        </button>
+        <p class="form-status mono" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand"><span class="brand-bracket">[</span>VM<span class="brand-bracket">]</span></span>
+      <p>Cybersecurity &amp; Cloud Security Analyst</p>
+    </div>
+
+    <div class="footer-social">
+      <a href="mailto:vineshofficial2002@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://linkedin.com/in/vigneshm-cyber" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="tel:+919843417248" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+    </div>
+
+    <p class="footer-copy mono">© <span id="year"></span> Vignesh M. All rights reserved.</p>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
